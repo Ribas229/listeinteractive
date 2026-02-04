@@ -1,0 +1,22 @@
+
+body {
+  margin: 0 ;
+  
+}
+
+div{
+  width: 600px;
+  margin: 0 auto;
+}
+
+/* THÈME CLAIR */
+.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* THÈME SOMBRE */
+.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
